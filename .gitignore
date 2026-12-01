@@ -1,0 +1,14 @@
+# Local environments and generated outputs
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+_build/
+.jupyter_cache/
+.pytest_cache/
+
+# Downloaded datasets and generated working subsets
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep

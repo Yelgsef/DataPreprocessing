@@ -1,0 +1,15 @@
+format: jb-book
+root: index
+parts:
+  - caption: Dữ liệu bảng
+    chapters:
+      - file: tabular/00_data_preparation
+      - file: tabular/01_eda
+      - file: tabular/02_preprocessing
+      - file: tabular/03_features
+  - caption: Văn bản
+    chapters:
+      - file: text/00_data_preparation
+      - file: text/01_eda
+      - file: text/02_preprocessing
+      - file: text/03_representation
