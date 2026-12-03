@@ -30,3 +30,26 @@ docs/
 ├── dataset-decisions.md     # Dataset, nguồn và lý do lựa chọn
 └── assignment-plan.md       # Các bước thực hiện
 ```
+
+## Chạy lại từ bản clone mới
+
+Dùng **Python 3.12**. Tạo hai môi trường vì các thí nghiệm weather và IMDB dùng các phiên bản scikit-learn khác nhau. Các lệnh sau chạy từ thư mục gốc của repo trên Linux/macOS.
+
+```bash
+python3.12 -m venv .venv/weather
+.venv/weather/bin/python -m pip install -r requirements.txt
+.venv/weather/bin/python -m ipykernel install --user --name weather-lab --display-name "Python (weather lab)"
+
+python3.12 -m venv .venv/imdb
+.venv/imdb/bin/python -m pip install -r book/text/requirements.txt
+.venv/imdb/bin/python -m ipykernel install --user --name imdb-lab --display-name "Python (IMDB lab)"
+```
+
+Lần build đầu cần Internet để lấy CSV, Parquet, dữ liệu NLTK và MiniLM. Mỗi nhánh chạy theo thứ tự 00 → 03. Kernel IMDB tự dùng GPU khi PyTorch nhận được CUDA. CPU cũng chạy được, với thời gian mã hóa dài hơn.
+
+```bash
+PYTHONHASHSEED=42 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 TOKENIZERS_PARALLELISM=false .venv/weather/bin/jupyter-book build book --all --warningiserror --keep-going
+python3 -m http.server 8000 --directory book/_build/html
+```
+
+Mở `http://localhost:8000` để đọc. Quá trình build chạy lại notebook và dừng nếu có lỗi thực thi. Để xuất bản bản đã kiểm tra, push mã nguồn và output notebook lên repository cá nhân. Chọn **Settings → Pages → Source → GitHub Actions**, rồi chạy **Actions → Publish Jupyter Book → Run workflow**. Workflow dựng HTML từ output trong commit để hiển thị đúng bản đã duyệt. URL nộp bài xuất hiện trong environment `github-pages` sau khi deploy thành công.

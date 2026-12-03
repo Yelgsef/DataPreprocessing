@@ -8,11 +8,11 @@ Phạm vi: **dữ liệu bảng (weatherAUS) + văn bản (Stanford IMDB)**.
 
 ## 1. Chuẩn bị
 
-- [ ] Khởi tạo Git, môi trường Python và danh sách thư viện có version.
-- [ ] Tạo cấu hình, mục lục và notebook cho Jupyter Book.
-- [ ] Đặt link nguồn dữ liệu trong README; notebook có mã tải và chuẩn bị dữ liệu, trực tiếp hoặc qua helper. Không commit dữ liệu thô lớn.
-- [ ] Kiểm tra dữ liệu gốc, missing, trùng lặp và nhãn; xác định dữ liệu dùng cho thí nghiệm.
-- [ ] Chốt train/test, seed, baseline và chỉ số đánh giá. Chỉ lấy mẫu cho thí nghiệm nặng khi cần và ghi rõ cách lấy mẫu.
+- [x] Khởi tạo Git, môi trường Python và danh sách thư viện có version.
+- [x] Tạo cấu hình, mục lục và notebook cho Jupyter Book.
+- [x] Đặt link nguồn dữ liệu trong README; notebook có mã tải và chuẩn bị dữ liệu, trực tiếp hoặc qua helper. Không commit dữ liệu thô lớn.
+- [x] Kiểm tra dữ liệu gốc, missing, trùng lặp và nhãn; xác định dữ liệu dùng cho thí nghiệm.
+- [x] Chốt train/test, seed, baseline và chỉ số đánh giá. Chỉ lấy mẫu cho thí nghiệm nặng khi cần và ghi rõ cách lấy mẫu.
 
 ## 2. Dữ liệu bảng — 30%
 
@@ -48,11 +48,11 @@ Phạm vi: **dữ liệu bảng (weatherAUS) + văn bản (Stanford IMDB)**.
 
 ## 4. Báo cáo, kiểm chứng và nộp bài — 40%
 
-- [ ] Mỗi kỹ thuật có markdown giải thích, code, kết quả và markdown phân tích. Score/p-value được lưu trong biến Python và in ra.
-- [ ] So sánh phương pháp, giải thích lựa chọn cuối và nêu giới hạn; phần báo cáo chiếm 20% tổng điểm.
-- [ ] Imputer, scaler, encoder, selector và các bước học từ corpus chỉ fit trên train; trong CV phải fit lại trong từng fold. Test dùng để đánh giá cuối.
-- [ ] README có tên, MSSV, mô tả dataset, link nguồn/tài nguyên, hướng dẫn cài đặt, tải dữ liệu và build book.
-- [ ] Chạy lại toàn bộ notebook và build book thành công; chương lỗi runtime không được chấm.
+- [x] Mỗi kỹ thuật có markdown giải thích, code, kết quả và markdown phân tích. Score/p-value được lưu trong biến Python và in ra.
+- [x] So sánh phương pháp, giải thích lựa chọn cuối và nêu giới hạn; phần báo cáo chiếm 20% tổng điểm.
+- [x] Imputer, scaler, encoder, selector và các bước học từ corpus chỉ fit trên train; trong CV phải fit lại trong từng fold. Test dùng để đánh giá cuối.
+- [x] README có tên, MSSV, mô tả dataset, link nguồn/tài nguyên, hướng dẫn cài đặt, tải dữ liệu và build book.
+- [x] Chạy lại toàn bộ notebook và build book thành công; chương lỗi runtime không được chấm.
 - [ ] Xuất bản GitHub Pages, kiểm tra các chương và tài nguyên; giữ URL hoạt động đến khi chấm xong.
 - [ ] Nộp duy nhất link book trên Moodle đúng hạn và chuẩn bị giải thích bài trong vấn đáp.
 

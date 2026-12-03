@@ -2,3 +2,8 @@ title: Data Preprocessing
 author: Nguyễn Thành Trung — 24127257
 execute:
   execute_notebooks: force
+  timeout: 1800
+  run_in_temp: false
+sphinx:
+  config:
+    nb_execution_raise_on_error: true
