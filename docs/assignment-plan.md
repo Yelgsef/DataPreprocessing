@@ -53,7 +53,7 @@ Phạm vi: **dữ liệu bảng (weatherAUS) + văn bản (Stanford IMDB)**.
 - [x] Imputer, scaler, encoder, selector và các bước học từ corpus chỉ fit trên train; trong CV phải fit lại trong từng fold. Test dùng để đánh giá cuối.
 - [x] README có tên, MSSV, mô tả dataset, link nguồn/tài nguyên, hướng dẫn cài đặt, tải dữ liệu và build book.
 - [x] Chạy lại toàn bộ notebook và build book thành công; chương lỗi runtime không được chấm.
-- [ ] Xuất bản GitHub Pages, kiểm tra các chương và tài nguyên; giữ URL hoạt động đến khi chấm xong.
+- [x] Xuất bản GitHub Pages ([https://yelgsef.github.io/DataPreprocessing/](https://yelgsef.github.io/DataPreprocessing/)), kiểm tra các chương và tài nguyên; giữ URL hoạt động đến khi chấm xong.
 - [ ] Nộp duy nhất link book trên Moodle đúng hạn và chuẩn bị giải thích bài trong vấn đáp.
 
 Thực hiện theo thứ tự: **chuẩn bị → EDA → so sánh kỹ thuật → chốt pipeline và báo cáo → kiểm chứng → xuất bản**.

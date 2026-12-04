@@ -4,7 +4,7 @@
 
 Bài cá nhân môn Data Mining: khám phá dữ liệu, so sánh các kỹ thuật tiền xử lý và đánh giá tác động trên **dữ liệu bảng và văn bản**.
 
-[Đề bài](https://hcmus-cs-ta.github.io/lab-book/data-mining/projects/preprocessing/) · [Lựa chọn dataset](docs/dataset-decisions.md) · [Kế hoạch thực hiện](docs/assignment-plan.md)
+[Jupyter Book (GitHub Pages)](https://yelgsef.github.io/DataPreprocessing/) · [Đề bài](https://hcmus-cs-ta.github.io/lab-book/data-mining/projects/preprocessing/) · [Lựa chọn dataset](docs/dataset-decisions.md) · [Kế hoạch thực hiện](docs/assignment-plan.md)
 
 ## Dữ liệu
 
